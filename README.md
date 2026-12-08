@@ -22,15 +22,11 @@ Currently, he is focused on **Memory Forensics, Windows Forensics, Threat Huntin
 
 **Outside of cybersecurity:** Abdelrahman enjoys reading, going to the gym, running, and connecting with people. These interests help him maintain a balanced lifestyle and stay motivated.
 
----
-
 ## 🎓 Education
 
 **Borg El Arab Technological University (BATU), Egypt**  
 Bachelor's Degree in **Information Technology (Computer Networking)**  
 2022 — 2026 | Excellent Academic Standing
-
----
 
 ## 💻 Core Skills
 
@@ -39,8 +35,6 @@ Bachelor's Degree in **Information Technology (Computer Networking)**
 - **Digital Forensics:** Memory Analysis, Disk Forensics, Windows & Linux Forensics, Network & Email Forensics
 - **Frameworks & Methodologies:** MITRE ATT&CK, Incident Response Methodologies
 
----
-
 ## 🛠️ Projects
 
 | Project | Description | Link |
@@ -48,8 +42,6 @@ Bachelor's Degree in **Information Technology (Computer Networking)**
 | **CyberShield ML Detection** | A Python-based Network Intrusion Detection System (NIDS) that uses machine learning models to analyze network traffic and classify flows as BENIGN or malicious. | [GitHub](https://github.com/Abd0M0/CyberShield-ML-Detection) |
 | **Windows and Linux Artifact Deep Dive** | A comparative technical analysis of forensic artifacts across Windows and Linux operating systems, exploring their structures, locations, and forensic value. | [GitHub](https://github.com/Abd0M0/Windows-and-Linux-Artifact-Deep-Dive) |
 | **Splunk & AD Lab Environment** | A hands-on SOC monitoring environment integrating Ubuntu Server running Splunk, Windows Server with Active Directory, Windows 10 as a target machine, and Kali Linux for attack simulation. | [GitHub](https://github.com/Abd0M0/Splunk-Active-Directory-SOC-Monitoring-Lab) |
-
----
 
 ## 📫 Contact Me
 
