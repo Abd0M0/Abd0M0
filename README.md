@@ -1,53 +1,57 @@
-<h1 align="center"> Abdalrahman Mohamed</h1>
-<h3 align="center">SOC Analyst | DFIR | Threat Hunter</h3>
+<h1 align="center">Abd0_M0@dfir</h1>
+<h3 align="center">SOC | DFIR | Threat Hunting</h3>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/abdelrahman-mohammad-15a954237/">
-<img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+  <a href="https://abdo-dfir.github.io/">Portfolio</a> •
+  <a href="https://github.com/Abd0M0">GitHub</a> •
+  <a href="https://www.linkedin.com/in/abdelrahman-mohammad-15a954237/">LinkedIn</a>
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
-Abdelrahman Mohamed is a **cybersecurity enthusiast and Security Analyst** with a strong interest in understanding how attacks work and how to defend against them. His main areas of focus include **Threat Hunting, Incident Response, and Digital Forensics**.
 
-He enjoys continuously learning new technologies, developing practical security skills, and exploring modern security operations. Abdelrahman also likes **sharing knowledge through technical writing, projects, and research** to help others learn more about cybersecurity.
+Abdelrahman Mohamed is a **cybersecurity professional and Information Technology graduate** with a strong interest in understanding how cyberattacks work and how to detect, investigate, and defend against them. His main areas of focus include **Threat Hunting, Incident Response, and Digital Forensics**.
 
-Through hands-on labs, security tools, and real-world scenarios, he is constantly working on improving his skills in security analysis, investigation, and system protection.
+He is passionate about continuously developing his technical skills, exploring security technologies, and investigating adversary techniques. Abdelrahman also enjoys **sharing knowledge through technical documentation, hands-on projects, and research** to contribute to the cybersecurity community.
 
-Currently, he is focused on **memory forensics, threat hunting techniques, and incident response** through hands-on labs and practical exercises.
+Through practical labs, forensic investigations, and security monitoring environments, he continues to strengthen his skills in security analysis, incident investigation, and threat detection.
 
-**Outside of cybersecurity:** Abdelrahman enjoys reading, going to the gym, running, and connecting with people. These personal interests help him stay balanced and motivated in both his professional and personal life.
+Currently, he is focused on **Memory Forensics, Windows Forensics, Threat Hunting, and Incident Response** through hands-on labs and practical investigations.
+
+**Outside of cybersecurity:** Abdelrahman enjoys reading, going to the gym, running, and connecting with people. These interests help him maintain a balanced lifestyle and stay motivated.
 
 ---
 
 ## 🎓 Education
-**Borg Al Arab Technological University (BATU), Egypt**  
+
+**Borg El Arab Technological University (BATU), Egypt**  
 Bachelor's Degree in **Information Technology (Computer Networking)**  
-2022 — 2026 | Excellent Academic Standing  
+2022 — 2026 | Excellent Academic Standing
 
 ---
 
 ## 💻 Core Skills
-- **Cyber Defense Frameworks & SIEM:** Splunk, ELK, QRadar  
-- **Threat Hunting & Incident Response:** Log Analysis, Network Traffic Analysis, Incident Reporting  
-- **Forensics:** Memory Analysis, Disk Analysis, Windows & Linux Forensics, Network & Email Forensics  
-- **Frameworks & Methodologies:** MITRE ATT&CK  
+
+- **Cyber Defense Frameworks & SIEM:** Splunk, ELK, QRadar
+- **Threat Hunting & Incident Response:** Log Analysis, Security Monitoring, Network Traffic Analysis, Incident Reporting
+- **Digital Forensics:** Memory Analysis, Disk Forensics, Windows & Linux Forensics, Network & Email Forensics
+- **Frameworks & Methodologies:** MITRE ATT&CK, Incident Response Methodologies
 
 ---
 
 ## 🛠️ Projects
+
 | Project | Description | Link |
-|---------|-------------|--------------|
-| **CyberShield ML Detection** | CyberShield ML is a Network Intrusion Detection System (NIDS) built entirely in Python. It trains machine learning models on real network traffic datasets and classifies flows as BENIGN or attack |[GitHub](https://github.com/Abd0M0/CyberShield-ML-Detection)|
-| **Windows and Linux Artifact Deep Dive** | Performs a deep comparative analysis of artifacts across Windows and Linux operating systems. | [GitHub](https://github.com/Abd0M0/Windows-and-Linux-Artifact-Deep-Dive) |
-| **Splunk & AD Lab Environment** | I deployed Ubuntu Server (Splunk), Windows Server with a domain controller, Windows 10 as a target machine, and Kali Linux for attacking purposes. | [GitHub](https://github.com/Abd0M0/Splunk-Active-Directory-SOC-Monitoring-Lab) |
+|---------|-------------|------|
+| **CyberShield ML Detection** | A Python-based Network Intrusion Detection System (NIDS) that uses machine learning models to analyze network traffic and classify flows as BENIGN or malicious. | [GitHub](https://github.com/Abd0M0/CyberShield-ML-Detection) |
+| **Windows and Linux Artifact Deep Dive** | A comparative technical analysis of forensic artifacts across Windows and Linux operating systems, exploring their structures, locations, and forensic value. | [GitHub](https://github.com/Abd0M0/Windows-and-Linux-Artifact-Deep-Dive) |
+| **Splunk & AD Lab Environment** | A hands-on SOC monitoring environment integrating Ubuntu Server running Splunk, Windows Server with Active Directory, Windows 10 as a target machine, and Kali Linux for attack simulation. | [GitHub](https://github.com/Abd0M0/Splunk-Active-Directory-SOC-Monitoring-Lab) |
 
 ---
 
 ## 📫 Contact Me
-- **Email:** `abdalrahmanmohamed51515@gmail.com`  
-- **LinkedIn:** [Abdelrahman Mohamed](https://www.linkedin.com/in/abdelrahman-mohammad-15a954237/)  
 
-
+- **Email:** `abdalrahmanmohamed51515@gmail.com`
+- **LinkedIn:** [Abdelrahman Mohamed](https://www.linkedin.com/in/abdelrahman-mohammad-15a954237/)
+- **Portfolio:** [DFIR Portfolio](https://abdo-dfir.github.io/)
