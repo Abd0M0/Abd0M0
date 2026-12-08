@@ -2,12 +2,13 @@
 <h3 align="center">SOC | DFIR | Threat Hunting</h3>
 
 <p align="center">
-  <a href="https://abdo-dfir.github.io/">Portfolio</a> •
-  <a href="https://github.com/Abd0M0">GitHub</a> •
-  <a href="https://www.linkedin.com/in/abdelrahman-mohammad-15a954237/">LinkedIn</a>
+  <a href="https://abdo-dfir.github.io/">
+    <img src="https://img.shields.io/badge/Abd0_M0%40dfir-Portfolio-2563EB?style=for-the-badge" />
+  </a>
+  <a href="https://www.linkedin.com/in/abdelrahman-mohammad-15a954237/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
-
----
 
 ## 🧑‍💻 About Me
 
